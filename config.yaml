@@ -1,0 +1,32 @@
+name: "Mosquito Bot"
+version: "2.0.3"
+slug: "mosquito_bot"
+description: "Lightweight Discord music and AI bot by Steve Pimenta"
+
+arch:
+  - aarch64
+
+startup: services
+boot: auto
+init: false
+
+map:
+  - config:rw
+
+options:
+  log_level: "INFO"
+  discord_bot_token: ""
+  bot_channel_id: "1515700855892869263"
+  send_online_message: true
+  ai_enabled: false
+  openai_api_key: ""
+  openai_model: "gpt-5.4-nano"
+
+schema:
+  log_level: "list(DEBUG|INFO|WARNING|ERROR)"
+  discord_bot_token: "password"
+  bot_channel_id: "str"
+  send_online_message: "bool"
+  ai_enabled: "bool"
+  openai_api_key: "password"
+  openai_model: "str"
